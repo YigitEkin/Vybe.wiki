@@ -256,5 +256,11 @@ function Foo() {
 }
 ```
 
+### Important Note
+On events, it is enough to assign any type as we only use it once. If you want, you can always check the official ts documentation and assign the necessary type however, any would be sufficient.
+```ts
+const Example = () => {
+return <Pressable onPress={(e: any)=> console.log(e.target.value)}
+}
 
 
